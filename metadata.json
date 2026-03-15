@@ -1,0 +1,5 @@
+{
+  "name": "ChatNova",
+  "description": "A modern AI-powered social application that connects random people around the world in one-to-one chat sessions.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
